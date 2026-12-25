@@ -7,7 +7,7 @@ real fixture lists, rival managers with a character of their own, transfer
 bidding wars, training weeks, dynamic news and talents breaking through
 in the right year. Every save game writes its own history.
 
-![Squad screen](screenshots/squad.jpg)
+![Tactics](screenshots/tactics.png)
 
 ## Download
 
@@ -42,7 +42,9 @@ Asset and addon packs can be downloaded separately.
   and risk management based on score and minute
 - A review after every match explaining what worked and what did not
 
-![Match day](screenshots/matchday.jpg)
+![Goal](screenshots/goal.png)
+
+![Quick substitution](screenshots/quick-substitution.png)
 
 ### Transfers and negotiations
 - Every club has its own transfer policy and strategy
@@ -50,7 +52,9 @@ Asset and addon packs can be downloaded separately.
 - Transfer rumours: real interest and smokescreens
 - Agents who put pressure on you when a player is unhappy
 
-![Transfer market and news](screenshots/transfers.jpg)
+![Inbox and newspaper](screenshots/inbox-newspaper.jpg)
+
+![Interview](screenshots/interview.jpg)
 
 ### Training and development
 - Training weeks with intensity, specialisation and injury risk
@@ -82,4 +86,14 @@ Created by Gerrit van Deenen (TheAudhdGuy).
 
 Classic Manager '90 is a fan-made project and is not affiliated with any
 football club, league or federation. Club and player names are used for
-identification purposes only. Screenshots are concept artwork.
+identification purposes only. 
+
+## More screenshots
+
+![Squad](screenshots/squad.jpg)
+
+![Tactics 4-3-3](screenshots/tactics-433.jpg)
+
+![Next match](screenshots/next-match.jpg)
+
+![Substitutions](screenshots/substitutions.jpg)
